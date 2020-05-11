@@ -8,10 +8,10 @@ And the output is the identification of a "set" of three cards (or all the possi
 
 The hardest part is the image recognition task: segment and label the cards. Then, finding the sets it's easy with brute force since the number of possible sets is not high.  
 
-## Segmentation of the board of cards
+## Card segmentation
 
-## Training a image classifier to label the cards.
-### label a training set
-### train the classifier
+## Training a image classifier to label a single card.
+### Building a training set
+### Training the classifier
 
 
